@@ -8,28 +8,42 @@ Research-driven projects in:
 • Portfolio Construction & Optimization
 • Derivatives
 
-## Repository Guide
-
 ## Featured Projects
 
-📈 Systematic Investing
+<details>
+<summary>📈 Systematic Investing</summary>
+  
 - Portfolio-Optimization
 - Dynamic-Factors
 - Factor-Timing
 - CTA-Strategies
 
-🤖 Machine Learning
+</details>
+
+<details>
+<summary>🤖 Machine Learning</summary>
+
 - Deep-Learning-Strategies
 - Reinforcement-Learning-Optimization
 
-📊 Asset Pricing
+</details>
+
+<details>
+<summary>📊 Asset Pricing & Research</summary>
+  
 - Macro-Shocks
 - Green-Factors
 - Retail-Investor-Trading
 
-⚙️ Derivatives
+</details>
+
+<details>
+<summary>⚙️ Derivatives</summary>
+
 - Option-Pricing
 - Forward-Curves
+
+</details>
 
 ## Current Focus
 
