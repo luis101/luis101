@@ -1,7 +1,3 @@
-<! ## Hi there 👋
-
--- PhD in Finance | Quantitative Research | Data Science -->
-
 ## Quantitative Research | Data Science
 
 Research-driven projects in:
@@ -42,6 +38,10 @@ Research-driven projects in:
 - Systematic investing across asset classes
 
 <!--
+## Hi there 👋
+
+-- PhD in Finance | Quantitative Research | Data Science
+
 **luis101/luis101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
